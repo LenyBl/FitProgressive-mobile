@@ -6,7 +6,7 @@ export function Bouton({ texte, color, onPress }: Props) {
       onPress={onPress}
       className={`items-center rounded-xl p-4 ${color || "bg-vert"}`}
     >
-      <Text className="font-semibold text-xl text-texte">
+      <Text className="text-[16px] font-semibold text-texte">
         {texte}
       </Text>
     </Pressable>

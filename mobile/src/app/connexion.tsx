@@ -86,7 +86,7 @@ export default function Connexion() {
           texte="Faire une demande d'inscription"
           color="bg-carte mb-6"
           onPress={() => {
-            router.push("/contact");
+            router.push("/inscription");
           }}
         />
         <View className="mb-6 flex-row items-center justify-center gap-4">

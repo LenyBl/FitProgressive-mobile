@@ -1,7 +1,11 @@
-import { View, Text, TextInput } from "react-native";
+import { View, Text } from "react-native";
 import { ChampAvecUnite } from "./ChampAvecUnite";
+import { ChampTexte } from "./ChampTexte";
+import { chiffresSeulement, erreurAge, erreurNom, sansChiffres } from "../utils/validation";
 
-export function InscriptionEtapeUn() {
+type Props = { nom: string; prenom: string; age: string; onChangeNom: (valeur: string) => void; onChangePrenom: (valeur: string) => void; onChangeAge: (valeur: string) => void };
+
+export function InscriptionEtapeUn({ nom, prenom, age, onChangeNom, onChangePrenom, onChangeAge }: Props) {
 
   return (
     <View>
@@ -12,17 +16,21 @@ export function InscriptionEtapeUn() {
         Trois petites étapes, une minute en tout.
       </Text>
       <Text className="mb-2 text-[16px] font-semibold text-texte">Nom</Text>
-      <TextInput
-        className="mb-6 rounded-xl border-2 border-carte bg-carte p-3.5 text-[16px] text-texte placeholder:text-gris focus:border-vert"
+      <ChampTexte
         placeholder="Votre nom"
+        value={nom}
+        erreur={erreurNom(nom)}
+        onChangeText={(valeur) => onChangeNom(sansChiffres(valeur))}
       />
       <Text className="mb-2 text-[16px] font-semibold text-texte">Prénom</Text>
-      <TextInput
-        className="mb-6 rounded-xl border-2 border-carte bg-carte p-3.5 text-[16px] text-texte placeholder:text-gris focus:border-vert"
+      <ChampTexte
         placeholder="Votre prénom"
+        value={prenom}
+        erreur={erreurNom(prenom)}
+        onChangeText={(valeur) => onChangePrenom(sansChiffres(valeur))}
       />
       <Text className="mb-2 text-[16px] font-semibold text-texte">Âge</Text>
-      <ChampAvecUnite placeholder="Votre âge" unite="ans" />
+      <ChampAvecUnite placeholder="Votre âge" unite="ans" value={age} erreur={erreurAge(age)} maxLength={2} onChangeText={(valeur) => onChangeAge(chiffresSeulement(valeur))} />
     </View>
   );
 }

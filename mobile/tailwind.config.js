@@ -12,6 +12,11 @@ module.exports = {
         texte: "#F2F4F1",
         gris: "#A7B0AA",
         vert: "#3F6B35",
+        barre: {
+          DEFAULT: "#1B201D",
+          bord: "#303532",
+          actif: "#1F3520",
+        },
       },
     },
   },

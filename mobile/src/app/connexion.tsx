@@ -86,7 +86,7 @@ export default function Connexion() {
         <Bouton
           texte="Se connecter"
           onPress={() => {
-            router.replace("/accueil");
+            router.replace("/dashboard");
           }}
         />
         <View className="mt-6">

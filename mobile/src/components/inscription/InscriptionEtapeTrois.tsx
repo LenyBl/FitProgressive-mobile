@@ -1,8 +1,8 @@
 import { Check } from "lucide-react-native";
 import { Pressable, View, Text } from "react-native";
 import { useRouter } from "expo-router";
-import { ChampTexte } from "./ChampTexte";
-import { erreurEmail, erreurNomComplet, erreurTelephone, sansChiffres, telephoneSeulement } from "../utils/validation";
+import { ChampTexte } from "@/components/commun/ChampTexte";
+import { erreurEmail, erreurNomComplet, erreurTelephone, sansChiffres, telephoneSeulement } from "@/utils/validation";
 
 type Props = { telephone: string; email: string; onChangeTelephone: (valeur: string) => void; onChangeEmail: (valeur: string) => void; accepte: boolean; onChangeAccepte: (valeur: boolean) => void; mineur: boolean; nomParent: string; telephoneParent: string; onChangeNomParent: (valeur: string) => void; onChangeTelephoneParent: (valeur: string) => void };
 

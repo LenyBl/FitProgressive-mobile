@@ -2,10 +2,10 @@ import { ActivityIndicator, Linking, Pressable, ScrollView, Text, View } from "r
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Clock } from "lucide-react-native";
-import { SelecteurCategorie } from "@/components/SelecteurCategorie";
+import { SelecteurCategorie } from "@/components/complements/SelecteurCategorie";
 import { COMPLEMENTS_EXEMPLE } from "@/data/complements";
 import type { CategorieComplement, Complement } from "@/types/complement";
-import { Disclaimer } from "@/components/Disclaimer";
+import { Disclaimer } from "@/components/complements/Disclaimer";
 
 // TODO API : remplacer le return par l'appel, par exemple :
 //   const reponse = await fetch("https://mon-api/complements");

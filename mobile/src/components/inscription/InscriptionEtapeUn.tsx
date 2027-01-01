@@ -1,7 +1,7 @@
 import { View, Text } from "react-native";
-import { ChampAvecUnite } from "./ChampAvecUnite";
-import { ChampTexte } from "./ChampTexte";
-import { chiffresSeulement, erreurAge, erreurNom, sansChiffres } from "../utils/validation";
+import { ChampAvecUnite } from "@/components/commun/ChampAvecUnite";
+import { ChampTexte } from "@/components/commun/ChampTexte";
+import { chiffresSeulement, erreurAge, erreurNom, sansChiffres } from "@/utils/validation";
 
 type Props = { nom: string; prenom: string; age: string; onChangeNom: (valeur: string) => void; onChangePrenom: (valeur: string) => void; onChangeAge: (valeur: string) => void };
 

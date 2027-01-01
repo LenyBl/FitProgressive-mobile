@@ -1,8 +1,8 @@
 import { useRouter } from "expo-router";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Pressable, Text, TextInput, View } from "react-native";
-import { Marque } from "../components/Marque";
-import { Bouton } from "../components/Bouton";
+import { Marque } from "@/components/commun/Marque";
+import { Bouton } from "@/components/commun/Bouton";
 
 export default function MotDePasseOublie() {
   const router = useRouter();

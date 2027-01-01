@@ -17,3 +17,9 @@ export type Phase = {
   ordre: number;
   semaines: Semaine[];
 };
+
+// Se déduit de « lundi », absent de la base.
+export type Periode = "passee" | "actuelle" | "a_venir";
+
+// Un chiffre de la carte d'une semaine, par exemple « 10 000 » et « Pas par jour ».
+export type Indicateur = { valeur: string; libelle: string };

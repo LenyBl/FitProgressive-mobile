@@ -9,7 +9,7 @@ import {
   Video,
 } from "lucide-react-native";
 
-import { BarreOnglets } from "../../components/BarreOnglets";
+import { BarreOnglets } from "@/components/commun/BarreOnglets";
 
 const ONGLETS = [
   { name: "dashboard", title: "Dashboard", Icone: LayoutDashboard },

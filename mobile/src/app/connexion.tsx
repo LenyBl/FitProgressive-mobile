@@ -1,9 +1,9 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { Pressable, Text, TextInput, View } from "react-native";
-import { Bouton } from "../components/Bouton";
+import { Bouton } from "@/components/commun/Bouton";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Marque } from "../components/Marque";
-import { Notification } from "../components/Notification";
+import { Marque } from "@/components/commun/Marque";
+import { Notification } from "@/components/commun/Notification";
 import { useEffect, useState } from "react";
 import { Eye, EyeOff } from "lucide-react-native";
 

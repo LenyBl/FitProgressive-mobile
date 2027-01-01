@@ -3,11 +3,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 import { ChevronLeft } from "lucide-react-native";
 import { useState } from "react";
-import { Bouton } from "../components/Bouton";
+import { Bouton } from "@/components/commun/Bouton";
 import { erreurAge, erreurEmail, erreurNom, erreurNomComplet, erreurPoids, erreurTaille, erreurTelephone, estMineur } from "../utils/validation";
-import { InscriptionEtapeUn } from "../components/InscriptionEtapeUn";
-import { InscriptionEtapeDeux } from "../components/InscriptionEtapeDeux";
-import { InscriptionEtapeTrois } from "../components/InscriptionEtapeTrois";
+import { InscriptionEtapeUn } from "@/components/inscription/InscriptionEtapeUn";
+import { InscriptionEtapeDeux } from "@/components/inscription/InscriptionEtapeDeux";
+import { InscriptionEtapeTrois } from "@/components/inscription/InscriptionEtapeTrois";
 
 export default function Inscription() {
   const router = useRouter();

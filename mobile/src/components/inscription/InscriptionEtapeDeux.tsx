@@ -1,6 +1,6 @@
 import { Pressable, View, Text } from "react-native";
-import { ChampAvecUnite } from "./ChampAvecUnite";
-import { chiffresSeulement, decimalSeulement, erreurPoids, erreurTaille } from "../utils/validation";
+import { ChampAvecUnite } from "@/components/commun/ChampAvecUnite";
+import { chiffresSeulement, decimalSeulement, erreurPoids, erreurTaille } from "@/utils/validation";
 
 type Props = { taille: string; poids: string; onChangeTaille: (valeur: string) => void; onChangePoids: (valeur: string) => void; objectif: string; seances: string; onChangeObjectif: (valeur: string) => void; onChangeSeances: (valeur: string) => void };
 
